@@ -20,10 +20,7 @@ This is fanweiya, programmer based in Guangdong, China.
     <img src="https://img.shields.io/github/followers/fanweiya?label=Followers&style=plastic" height="25px" alt="github follow" /> </a>
 <a href="f845952804@gmail.com"> 
     <img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=plastic&logo=gmail&logoColor=white" height="25px" alt="Email" /></a>
-    <img src="https://profile-counter.glitch.me/fanweiya/count.svg" />
 </p> 
-
-<img style="width: 50%" align="medium" src="https://github-readme-stats.vercel.app/api?username=fanweiya&show_icons=true&hide_border=true&count_private=true" />
 
 | Languages | Tools | OS and Frameworks |
 | ----------- | ---------- | -------------------- |
