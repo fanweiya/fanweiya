@@ -1,28 +1,37 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/shanghai-night.gif">
-  <img src="./assets/sunset.gif" width="100%" alt="fanweiya · 计算机视觉工程师。上海黄浦江畔，列车从镜头前驶过，远处是东方明珠和陆家嘴的天际线。">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/shanghai-midnight.gif">
+  <img src="./assets/shanghai-dusk.gif" width="100%" alt="fanweiya 在上海，关注人工智能、智能体、应用与服务、嵌入式系统、生成式 AI 和基础设施。列车从黄浦江畔驶过，远处是陆家嘴的天际线。">
 </picture>
 
 <p align="center">
-  <strong>你好，我是 fanweiya。</strong> 我喜欢看动画，也喜欢教计算机看懂画面。<br>
-  平时用 Python 和 PyTorch 训练模型，用 C++ 部署模型，用 Go 开发桌面应用。
+  <strong>你好，我是 fanweiya。</strong> 我的代码跑在 GPU 服务器上，也跑在掌心大小的 ESP32 开发板上。<br>
+  我训练模型，开发 AI 智能体、桌面应用和网站，也喜欢用 AI 做动画、配音。
 </p>
 
 <p align="center">
-  <a href="mailto:f845952804@gmail.com"><img src="./assets/mail.svg" width="23" height="16" alt=""> f845952804@gmail.com</a>
+  <a href="mailto:fanweiya.ai@gmail.com"><img src="./assets/mail.svg" width="23" height="16" alt=""> fanweiya.ai@gmail.com</a>
   &nbsp; · &nbsp;
   <a href="./README.md">English</a>
 </p>
 
 <details>
-  <summary><strong>计算机怎么看这列火车？</strong></summary>
+  <summary><strong>看看镜头背后</strong></summary>
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-shanghai-night.png">
-    <img src="./assets/vision-sunset.png" width="100%" alt="检测框标出了列车的位置，薄荷绿标出了列车的轮廓，深度图显示列车比远处的建筑更近。">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-midnight.gif">
+    <img src="./assets/studio-dusk.gif" width="100%" alt="窗外是上海的天际线。左屏上的智能体正在传递消息，中间的剪辑画面和右侧的 ESP32 小屏同步播放列车动画。">
   </picture>
-  <p align="center">
-    列车在哪里？哪些像素属于它？它离镜头有多近？<br>
-    <sub>用原画图层绘制的目标检测、语义分割和深度估计示意图。</sub>
-  </p>
+  <p align="center"><sub>留意中间的剪辑画面和右边的小屏。两列车会同时经过屏幕中央。</sub></p>
+  <details>
+    <summary>放大看看这列火车</summary>
+    <br>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-shanghai-night.png">
+      <img src="./assets/vision-sunset.png" width="100%" alt="检测框标出了列车的位置，薄荷绿标出了列车的轮廓，深度图显示列车比远处的建筑更近。">
+    </picture>
+    <p align="center">
+      列车在哪里？哪些像素属于它？它离镜头有多近？<br>
+      <sub>用原画图层绘制的目标检测、语义分割和深度估计示意图。</sub>
+    </p>
+  </details>
 </details>
