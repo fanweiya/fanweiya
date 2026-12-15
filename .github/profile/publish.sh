@@ -15,7 +15,7 @@ else
   git read-tree --empty
 fi
 
-for image in shanghai.gif studio.gif vision.gif; do
+for image in shanghai.gif ai.gif agents.gif software.gif devices.gif creative.gif infra.gif; do
   id=$(git hash-object -w -- "$RUNNER_TEMP/rendered/$image")
   git update-index --add --cacheinfo "100644,$id,$image"
 done
