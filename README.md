@@ -4,8 +4,8 @@
 </picture>
 
 <p align="center">
-  <strong>Hi, I’m fanweiya.</strong> I write code for GPU servers and palm-sized ESP32 boards.<br>
-  I train models, build AI agents and apps, and experiment with generative video and sound.
+  <strong>Hi, I’m fanweiya.</strong> My code runs on GPU servers and on ESP32 boards that fit in my palm.<br>
+  I train models, build agents and apps, and use AI to make animations and sound.
 </p>
 
 <p align="center">
@@ -13,6 +13,17 @@
   &nbsp; · &nbsp;
   <a href="./README.zh-CN.md">简体中文</a>
 </p>
+
+<details>
+  <summary><strong>Why 28 windows?</strong></summary>
+  <br>
+  <img src="./assets/ticket.png" width="100%" alt="Shanghai ticket for November 1–28, 2026. Four carriages represent four weeks with 57, 75, 24 and 11 GitHub contributions, totaling 167.">
+  <p align="center">
+    I tucked four weeks of my GitHub activity into the train.<br>
+    Each carriage is a week. Each wide window is a day, from Sunday to Saturday.<br>
+    <sub>Brighter windows mean more contributions. The third window in the second car marks November 10, a day with 46 contributions.</sub>
+  </p>
+</details>
 
 <details>
   <summary><strong>Step behind the camera</strong></summary>

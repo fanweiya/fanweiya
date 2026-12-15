@@ -15,6 +15,17 @@
 </p>
 
 <details>
+  <summary><strong>为什么是 28 扇车窗？</strong></summary>
+  <br>
+  <img src="./assets/ticket.png" width="100%" alt="上海像素车票，记录 2026 年 11 月 1 日至 28 日的 GitHub 贡献。四节车厢依次为 57、75、24、11 次，合计 167 次。">
+  <p align="center">
+    我把四周的 GitHub 贡献记录藏进了这趟列车。<br>
+    每节车厢代表一周，七扇大窗从左到右对应周日到周六。当天贡献越多，窗户越亮。<br>
+    <sub>第二节车厢的第三扇窗是 11 月 10 日。那天有 46 次贡献。</sub>
+  </p>
+</details>
+
+<details>
   <summary><strong>看看镜头背后</strong></summary>
   <br>
   <picture>
