@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/moonlight.gif">
-  <img src="./assets/sunset.gif" width="100%" alt="fanweiya · 计算机视觉工程师。列车从江边驶过，屋顶的相机记录着广州的夜色和上海的黄昏。">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/shanghai-night.gif">
+  <img src="./assets/sunset.gif" width="100%" alt="fanweiya · 计算机视觉工程师。上海黄浦江畔，列车从镜头前驶过，远处是东方明珠和陆家嘴的天际线。">
 </picture>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <summary><strong>计算机怎么看这列火车？</strong></summary>
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-moonlight.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-shanghai-night.png">
     <img src="./assets/vision-sunset.png" width="100%" alt="检测框标出了列车的位置，薄荷绿标出了列车的轮廓，深度图显示列车比远处的建筑更近。">
   </picture>
   <p align="center">

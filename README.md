@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/moonlight.gif">
-  <img src="./assets/sunset.gif" width="100%" alt="fanweiya · AI engineer working in computer vision. A train passes a rooftop camera in Guangzhou at night or Shanghai at sunset.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/shanghai-night.gif">
+  <img src="./assets/sunset.gif" width="100%" alt="fanweiya · AI engineer working in computer vision. A rooftop camera captures a passing train and Shanghai’s skyline across the Huangpu River.">
 </picture>
 
 <p align="center">
@@ -18,7 +18,7 @@
   <summary><strong>How would a computer see the train?</strong></summary>
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-moonlight.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-shanghai-night.png">
     <img src="./assets/vision-sunset.png" width="100%" alt="A box locates the train, a mint-green mask marks its pixels, and a depth map shows it closer than the skyline.">
   </picture>
   <p align="center">
