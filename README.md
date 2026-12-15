@@ -46,3 +46,5 @@
     </p>
   </details>
 </details>
+
+<p align="center"><sub>Original profile text © fanweiya · <a href="LICENSE">CC BY 4.0</a> · <a href="NOTICE">Artwork and other exclusions</a></sub></p>

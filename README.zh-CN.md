@@ -46,3 +46,5 @@
     </p>
   </details>
 </details>
+
+<p align="center"><sub>原创介绍文字 © fanweiya · <a href="LICENSE">知识共享署名 4.0</a> · <a href="NOTICE">图像、动画等除外内容</a></sub></p>
