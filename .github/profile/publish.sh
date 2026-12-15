@@ -9,12 +9,10 @@ parents=()
 if [[ -n "$remote" ]]; then
   git fetch --no-tags --depth=1 origin "$ref"
   previous=$(git rev-parse FETCH_HEAD)
-  git read-tree "$previous"
   parents=(-p "$previous")
-else
-  git read-tree --empty
 fi
 
+git read-tree --empty
 for image in shanghai.gif ai.gif agents.gif software.gif devices.gif creative.gif infra.gif; do
   id=$(git hash-object -w -- "$RUNNER_TEMP/rendered/$image")
   git update-index --add --cacheinfo "100644,$id,$image"
