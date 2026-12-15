@@ -1,0 +1,30 @@
+name: Shanghai profile
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shanghai-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'fanweiya/fanweiya' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Install GIF reader
+        run: npm ci --prefix .github/profile --ignore-scripts --no-audit --no-fund
+      - name: Render the current scene
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .github/profile/refresh.cjs "$RUNNER_TEMP/rendered"
+      - name: Publish changed images only
+        run: bash .github/profile/publish.sh

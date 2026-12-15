@@ -1,0 +1,7 @@
+{
+  "name": "shanghai-profile",
+  "private": true,
+  "dependencies": {
+    "omggif": "1.0.10"
+  }
+}
