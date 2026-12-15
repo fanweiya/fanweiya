@@ -5,7 +5,7 @@ This is fanweiya, programmer based in Guangdong, China.
 
 - 😄 My name is fanweiya.
 - 🌱 I’m currently learning how to enjoy life and work.
-- 📫 How to reach me: [f845952804@gmail.com](f845952804@gmail.com)
+- 📫 How to reach me: [fanweiya.ai@gmail.com](fanweiya.ai@gmail.com)
 - ⚡ Fun fact: animations, movies and reading.
 -->
 
