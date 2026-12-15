@@ -1,11 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/shanghai-midnight.gif">
-  <img src="./assets/shanghai-dusk.gif" width="100%" alt="fanweiya in Shanghai · AI engineering, agents, apps and services, embedded systems, generative AI and infrastructure. A train passes the skyline across the Huangpu River.">
-</picture>
-
 <p align="center">
-  <strong>Hi, I’m fanweiya.</strong> My code runs on GPU servers and on ESP32 boards that fit in my palm.<br>
-  I train models, build agents and apps, and use AI to make animations and sound.
+  <img src="https://raw.githubusercontent.com/fanweiya/fanweiya/profile-art/shanghai.gif" width="100%" alt="fanweiya · Shanghai. A pixel train passes the Huangpu River with the Lujiazui skyline in the distance.">
 </p>
 
 <p align="center">
@@ -14,36 +8,26 @@
   <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
-<details>
-  <summary><strong>Why 28 windows?</strong></summary>
-  <br>
-  <img src="./assets/ticket.png" width="100%" alt="Shanghai ticket for November 1–28, 2026. Four carriages represent four weeks with 57, 75, 24 and 11 GitHub contributions, totaling 167.">
-  <p align="center">
-    I tucked four weeks of my GitHub activity into the train.<br>
-    Each carriage is a week. Each wide window is a day, from Sunday to Saturday.<br>
-    <sub>Brighter windows mean more contributions. The third window in the second car marks November 10, a day with 46 contributions.</sub>
-  </p>
-</details>
+<p><img src="./assets/ai.png" width="24" height="24" align="center" alt=""> &nbsp;<strong>Artificial intelligence</strong> &nbsp;·&nbsp; Deep learning, computer vision, model training and deployment for inference</p>
+
+<p><img src="./assets/agents.png" width="24" height="24" align="center" alt=""> &nbsp;<strong>AI agents</strong> &nbsp;·&nbsp; Multi-agent collaboration, tool development and automation</p>
+
+<p><img src="./assets/software.png" width="24" height="24" align="center" alt=""> &nbsp;<strong>Software engineering</strong> &nbsp;·&nbsp; Desktop applications, web development and backend services</p>
+
+<p><img src="./assets/devices.png" width="24" height="24" align="center" alt=""> &nbsp;<strong>Embedded systems &amp; IoT</strong> &nbsp;·&nbsp; ESP32, smart homes and firmware development</p>
+
+<p><img src="./assets/creative.png" width="24" height="24" align="center" alt=""> &nbsp;<strong>Generative AI</strong> &nbsp;·&nbsp; Image, video, speech and 3D generation</p>
+
+<p><img src="./assets/infra.png" width="24" height="24" align="center" alt=""> &nbsp;<strong>Infrastructure</strong> &nbsp;·&nbsp; GPU servers, containers, cloud services and networking</p>
 
 <details>
   <summary><strong>Step behind the camera</strong></summary>
   <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-midnight.gif">
-    <img src="./assets/studio-dusk.gif" width="100%" alt="A pixel studio overlooking Shanghai. Agents exchange messages on the left. The train plays in sync on the editing monitor and the tiny ESP32 screen.">
-  </picture>
-  <p align="center"><sub>Watch the train on the editing monitor and the little screen on the right. They share a clock.</sub></p>
+  <img src="https://raw.githubusercontent.com/fanweiya/fanweiya/profile-art/studio.gif" width="100%" alt="In a studio overlooking Shanghai, agents exchange messages while a monitor and an ESP32 display play the same train animation.">
   <details>
     <summary>Zoom in on the train</summary>
     <br>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-shanghai-night.png">
-      <img src="./assets/vision-sunset.png" width="100%" alt="A box locates the train, a mint-green mask marks its pixels, and a depth map shows it closer than the skyline.">
-    </picture>
-    <p align="center">
-      Where’s the train? Which pixels belong to it? How close is it?<br>
-      <sub>Three computer vision tasks illustrated with the layers of this pixel scene.</sub>
-    </p>
+    <img src="https://raw.githubusercontent.com/fanweiya/fanweiya/profile-art/vision.gif" width="100%" alt="Three views of the train illustrate object detection, semantic segmentation and depth estimation.">
   </details>
 </details>
 
